@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <!-- ============================================================
+       META — Encodage, viewport, SEO
+  ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cahier des charges du projet fil rouge Évasion Prestige — Formation DWWM Titre Professionnel Niveau 5 · MODE 83 Draguignan">
+  <meta name="keywords" content="cahier des charges, DWWM, titre professionnel, développeur web, MODE 83, Draguignan, Évasion Prestige">
+  <meta name="author" content="Jean-Claude Lugo — MODE 83 Draguignan">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050507">
+  <!-- ============================================================
+       META — Encodage, viewport, SEO
+  ============================================================ -->
+
+
+  <!-- ============================================================
+       RESSOURCES EXTERNES
+  ============================================================ -->
+  <!-- Preconnect — ouvrir les connexions en amont -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+  <!-- Bootstrap 5.3.0 CSS (critique pour la mise en page) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+
+  <!-- Bootstrap Icons (non-critique au premier affichage → chargement async) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"></noscript>
+
+  <!-- Google Fonts (non-critique au premier affichage → chargement async) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"></noscript>
+  <!-- ============================================================
+       RESSOURCES EXTERNES
+  ============================================================ -->
+
+
+  <!-- Favicon principal -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+
+  <!-- Version haute résolution -->
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192x192.png">
+
+  <!-- Option WebP moderne -->
+  <link rel="icon" type="image/webp" href="images/favicon.webp">
+
+  <!-- Compatibilité Apple -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+
+
+  <title>Cahier des charges — Évasion Prestige | MODE 83</title>
+
+
+  <!-- Feuille de styles personnalisée -->
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+  <!-- ============================================================
+       BARRE DE PROGRESSION DE LECTURE
+  ============================================================ -->
+  <div id="reading-progress" role="progressbar" aria-label="Progression de lecture" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+  <!-- ============================================================
+       LOADER DE PAGE
+  ============================================================ -->
+  <div id="page-loader" role="status" aria-label="Chargement en cours">
+    <div class="loader-brand">MODE <span>83</span></div>
+    <div class="loader-ring" aria-hidden="true"></div>
+    <p class="loader-text">Cahier des charges · Agence de voyage Évasion Prestige</p>
+  </div>
+
+  <!-- ============================================================
+       TABLE DES MATIÈRES LATÉRALE (points de navigation)
+  ============================================================ -->
+  <nav class="toc-sidebar" aria-label="Navigation rapide entre les sections">
+    <button class="toc-dot" data-section="introduction" aria-label="Introduction" title="Introduction"></button>
+    <button class="toc-dot" data-section="projet" aria-label="Le Projet" title="Le Projet"></button>
+    <button class="toc-dot" data-section="organisation" aria-label="Organisation" title="Organisation"></button>
+    <button class="toc-dot" data-section="realisations" aria-label="Réalisations" title="Réalisations"></button>
+    <button class="toc-dot" data-section="contraintes" aria-label="Contraintes" title="Contraintes"></button>
+    <button class="toc-dot" data-section="attendus" aria-label="Attendus" title="Attendus"></button>
+    <button class="toc-dot" data-section="evaluation" aria-label="Évaluation" title="Évaluation"></button>
+    <button class="toc-dot" data-section="conseils" aria-label="Conseils" title="Conseils"></button>
+    <button class="toc-dot" data-section="conclusion" aria-label="Conclusion" title="Conclusion"></button>
+  </nav>
+
+  <!-- ============================================================
+       NAVIGATION PRINCIPALE
+  ============================================================ -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-premium fixed-top" role="navigation" aria-label="Navigation principale">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-premium" href="#hero" aria-label="Retour en haut de page">
+        <img 
+          src="images/favicon2.webp" 
+          alt="Logo Évasion Prestige" 
+          class="navbar-logo"
+          width="45"
+          height="45"
+          loading="eager"
+        >
+        MODE <span>83</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Ouvrir le menu de navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link nav-link-premium" href="#introduction">Introduction</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-premium" href="#projet">Projet</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-premium" href="#organisation">Formation</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-premium" href="#realisations">Réalisations</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-premium" href="#contraintes">Contraintes</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-premium" href="#evaluation">Évaluation</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-premium" href="#conseils">Conseils</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- ============================================================
+       NAVIGATION PRINCIPALE
+  ============================================================ -->
+
+
+
+  <!-- ============================================================
+       SECTION HERO
+  ============================================================ -->
+  <header id="hero" class="hero-section" role="banner" aria-label="Présentation du cahier des charges">
+    <div class="hero-content">
+      <!-- ===== IMAGE LOGO CAHIER DES CHARGES ===== -->
+      <div class="hero-logo-wrapper reveal">
+        <img 
+          src="images/favicon2.webp" 
+          alt="Logo Cahier des Charges Voyages Évasion Prestige — Projet Fil Rouge" 
+          class="hero-logo"
+          width="400"
+          height="400"
+          loading="eager"
+        >
+      </div>
+      <!-- ===== FIN IMAGE LOGO ===== -->
+      <div class="hero-badge" aria-hidden="true">Formation DWWM · Titre Pro Niveau 5</div>
+      <h1 class="hero-title">
+        Cahier des charges<br><span class="gold">Voyages Évasion Prestige</span>
+      </h1>
+      <p class="hero-subtitle">
+        Projet fil rouge — Votre passeport vers le métier de Développeur Web et Web Mobile
+      </p>
+      <div class="hero-cta">
+        <a href="#introduction" class="btn-gold" aria-label="Découvrir le cahier des charges">
+          <i class="bi bi-arrow-down-circle" aria-hidden="true"></i>
+          Découvrir le projet
+        </a>
+      </div>
+      <!-- Statistiques clés -->
+      <div class="row mt-5 pt-4 g-3 justify-content-center" role="group" aria-label="Chiffres clés de la formation">
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-number" data-count="9" aria-label="9 mois de formation">0</div>
+            <div class="stat-label">Mois de formation</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-number" data-count="7400" data-suffix="+" aria-label="Plus de 7400 lignes de code">0</div>
+            <div class="stat-label">Lignes de code</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-number" data-count="2" aria-label="2 versions à réaliser">0</div>
+            <div class="stat-label">Versions à réaliser</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-number" data-count="12" aria-label="12 offres de voyage">0</div>
+            <div class="stat-label">Offres de voyage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       MAIN — CONTENU PRINCIPAL
+  ============================================================ -->
+  <main role="main" aria-label="Contenu principal du cahier des charges">
+
+
+    <!-- ========================================================
+         SECTION 1 : INTRODUCTION PREMIUM
+    ======================================================== -->
+    <section id="introduction" class="section-premium" role="region" aria-labelledby="titre-introduction">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">01 — Introduction</span>
+          <h2 id="titre-introduction" class="section-title">Bienvenue dans votre parcours</h2>
+          <hr class="section-divider" aria-hidden="true">
+          <p class="section-subtitle">Un voyage de 9 mois vers l'excellence du développement web</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6 reveal-left">
+            <p>Vous entamez aujourd'hui une aventure passionnante : <br> la formation <strong class="text-gold">Développeur Web et Web Mobile</strong> <br> (titre professionnel de niveau 5, équivalent Bac+2). <br> Pendant <strong>9 mois intensifs</strong>, incluant un stage de 5 semaines en entreprise, vous allez acquérir les compétences professionnelles recherchées par les entreprises du numérique.</p>
+            <p>Ce cahier des charges est votre <strong class="text-gold">feuille de route</strong>. <br> Il détaille le projet fil rouge que vous devrez réaliser en autonomie complète — de la première ligne de code au déploiement final. <br> Ce projet, <strong>« Évasion Prestige »</strong>, simule une agence de voyage de luxe basée à Draguignan, dans le Var.</p>
+            <p>Vous partirez de zéro, avec pour seules ressources vos cours et les supports gratuits disponibles en ligne. <br> C'est un défi exigeant, mais c'est exactement ce qui vous préparera au monde professionnel.</p>
+          </div>
+          <div class="col-lg-6 reveal-right">
+            <div class="callout-premium warning">
+              <div class="callout-title"><i class="bi bi-stars" aria-hidden="true"></i> Pourquoi ce projet ?</div>
+              <p class="callout-text">Le projet « Évasion Prestige » n'est pas un simple exercice. <br> C'est une application complète de <strong>+ de 7 400 lignes de code</strong> qui couvre l'ensemble des compétences du titre professionnel DWWM. <br> En le réalisant, vous constituerez un <strong>portfolio professionnel solide</strong> pour vos futurs entretiens d'embauche.</p>
+            </div>
+            <div class="callout-premium info">
+              <div class="callout-title"><i class="bi bi-briefcase" aria-hidden="true"></i> Projection vers l'emploi</div>
+              <p class="callout-text">Le secteur du développement web recrute activement dans le Var et sur la Côte d'Azur. <br> En maîtrisant le front-end, le back-end et l'architecture MVC, vous serez opérationnel dès votre premier poste : développeur web junior, intégrateur, développeur full-stack ou freelance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================
+         SECTION 1 : INTRODUCTION PREMIUM
+    ======================================================== -->
+
+
+
+
+    <!-- ========================================================
+         SECTION 2 : PRÉSENTATION DU PROJET FIL ROUGE
+    ======================================================== -->
+    <section id="projet" class="section-premium" role="region" aria-labelledby="titre-projet">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">02 — Le Projet</span>
+          <h2 id="titre-projet" class="section-title">Évasion Prestige — Agence de Voyage de Luxe</h2>
+          <hr class="section-divider" aria-hidden="true">
+          <p class="section-subtitle">Un site e-commerce haut de gamme proposant 12 offres de voyage exclusives</p>
+        </div>
+
+        <!-- Objectifs -->
+        <div class="row g-4 mb-5">
+          <div class="col-md-4 reveal">
+            <div class="card-premium">
+              <div class="card-icon"><i class="bi bi-bullseye" aria-hidden="true"></i></div>
+              <h3 class="card-title">Objectif principal</h3>
+              <p class="card-text">Créer une application web complète pour une agence de voyage de luxe, en deux versions progressives : <br> front-end pur, puis full-stack MVC avec base de données.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal" style="transition-delay: 0.1s;">
+            <div class="card-premium">
+              <div class="card-icon"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
+              <h3 class="card-title">Compétences visées</h3>
+              <p class="card-text">HTML5 sémantique, CSS3 avancé, JavaScript natif, PHP/PDO, architecture MVC, MySQL, responsive design, accessibilité WCAG, déploiement et tests.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal" style="transition-delay: 0.2s;">
+            <div class="card-premium">
+              <div class="card-icon"><i class="bi bi-trophy" aria-hidden="true"></i></div>
+              <h3 class="card-title">Résultat attendu</h3>
+              <p class="card-text">Deux applications fonctionnelles totalisant plus de 7 400 lignes de code, avec un design premium, 12 offres de voyage, un système de panier, de fidélité et d'administration.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Le concept Évasion Prestige -->
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7 reveal-left">
+            <h3 class="mb-3">Le concept <span class="text-gold">Évasion Prestige</span></h3>
+            <p>Évasion Prestige est une agence de voyage de luxe fictive basée à Draguignan. <br> Son site propose <strong>12 offres exclusives</strong> réparties en 4 catégories :</p>
+            <div class="row g-2 mt-3">
+              <div class="col-6">
+                <span class="tech-badge"><i class="bi bi-sun" aria-hidden="true"></i> Séjours</span>
+              </div>
+              <div class="col-6">
+                <span class="tech-badge"><i class="bi bi-box" aria-hidden="true"></i> Formules</span>
+              </div>
+              <div class="col-6">
+                <span class="tech-badge"><i class="bi bi-stars" aria-hidden="true"></i> Expériences</span>
+              </div>
+              <div class="col-6">
+                <span class="tech-badge"><i class="bi bi-heart-pulse" aria-hidden="true"></i> Bien-être</span>
+              </div>
+            </div>
+            <p class="mt-3">L'application intègre un <strong>programme de fidélité « Club Évasion »</strong> avec surclassements, conciergerie et spa offert, une newsletter, un système de panier avec devises multiples (EUR/USD/CHF) et un back-office d'administration complet.</p>
+          </div>
+          <div class="col-lg-5 reveal-right">
+            <div class="card-premium" style="background: linear-gradient(135deg, rgba(201,168,76,0.05), rgba(201,168,76,0.02));">
+              <h4 class="text-gold mb-3"><i class="bi bi-gem" aria-hidden="true"></i> Les 12 offres</h4>
+              <ul class="list-premium list-arrow" aria-label="Liste des 12 offres de voyage">
+                <li>Séjour Côte d'Azur — 1 890 €</li>
+                <li>Safari Premium Kenya — 4 950 €</li>
+                <li>Escapade Maldives — 6 200 €</li>
+                <li>Conciergerie annuelle — 2 990 €</li>
+                <li>Pack 3 City Breaks — 1 490 €</li>
+                <li>Soirée dégustation grands crus — 290 €</li>
+                <li>Vol hélicoptère Côte d'Azur — 450 €</li>
+                <li>Croisière Caraïbes VIP — 3 800 €</li>
+                <li>Cure thalasso prestige — 890 €</li>
+                <li>Retraite Yoga Bali — 2 450 €</li>
+                <li>Hammam &amp; spa Marrakech — 690 €</li>
+                <li>Carte cadeau évasion — 500 €</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================
+         SECTION 2 : PRÉSENTATION DU PROJET FIL ROUGE
+    ======================================================== -->
+
+
+
+
+    <!-- ========================================================
+         SECTION 3 : ORGANISATION DE LA FORMATION (9 MOIS)
+    ======================================================== -->
+    <section id="organisation" class="section-premium" role="region" aria-labelledby="titre-organisation">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">03 — Organisation</span>
+          <h2 id="titre-organisation" class="section-title">9 mois de formation structurée</h2>
+          <hr class="section-divider" aria-hidden="true">
+          <p class="section-subtitle">Une progression pédagogique pensée pour vous emmener du zéro au professionnel</p>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline" role="list" aria-label="Chronologie de la formation">
+
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-period">Mois 1 — 2</div>
+              <h3 class="timeline-title">Fondamentaux du Web</h3>
+              <p class="timeline-desc">HTML5 sémantique, CSS3 moderne, responsive design avec Bootstrap 5, accessibilité WCAG. <br> Vous apprendrez à structurer une page, à la styliser avec élégance et à la rendre accessible à tous.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.1s;" role="listitem">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-period">Mois 3 — 4</div>
+              <h3 class="timeline-title">JavaScript &amp; Interactivité</h3>
+              <p class="timeline-desc">JavaScript natif, manipulation du DOM, événements, localStorage, IndexedDB. <br> Vous donnerez vie à vos pages avec des interactions riches : filtres, panier, animations, formulaires dynamiques.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.2s;" role="listitem">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-period">Mois 4 — 5</div>
+              <h3 class="timeline-title"><i class="bi bi-star-fill text-gold" aria-hidden="true"></i> Réalisation Version 1 — Front-End</h3>
+              <p class="timeline-desc">Création complète du site « Évasion Prestige » <br> en HTML/CSS/JS.  Environ 7 400 lignes de code. <br> Design premium, 12 offres, panier, fidélité, newsletter, administration — tout en client-side.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.3s;" role="listitem">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-period">Mois 5 — 6</div>
+              <h3 class="timeline-title">PHP, MySQL &amp; Architecture MVC</h3>
+              <p class="timeline-desc">Introduction à PHP, requêtes PDO sécurisées, conception de bases de données MySQL, comprendre et implémenter le pattern MVC (Modèle-Vue-Contrôleur).</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.4s;" role="listitem">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-period">Mois 6 — 7</div>
+              <h3 class="timeline-title"><i class="bi bi-star-fill text-gold" aria-hidden="true"></i> Réalisation Version 2 — Full Stack MVC</h3>
+              <p class="timeline-desc">Transposition complète du projet en PHP/PDO <br> avec architecture MVC stricte. Remplacement du localStorage par une base MySQL, routeur PHP, contrôleur API, modèles de données sécurisés.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.5s;" role="listitem">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-period">Mois 7 — 8</div>
+              <h3 class="timeline-title">Stage en entreprise — 5 semaines</h3>
+              <p class="timeline-desc">Immersion professionnelle dans une entreprise du numérique. <br> Mise en pratique de vos compétences en conditions réelles, découverte du travail en équipe et des méthodologies professionnelles (Git, Agile…).</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.6s;" role="listitem">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-period">Mois 9</div>
+              <h3 class="timeline-title">Préparation &amp; Passage du Titre Pro</h3>
+              <p class="timeline-desc">Finalisation du dossier professionnel, préparation de la présentation orale de votre projet, révisions et simulations d'examen. Passage du titre professionnel DWWM de niveau 5.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================
+         SECTION 3 : ORGANISATION DE LA FORMATION (9 MOIS)
+    ======================================================== -->
+
+
+
+
+    <!-- ========================================================
+         SECTION 4 : DÉTAIL DES DEUX RÉALISATIONS
+    ======================================================== -->
+    <section id="realisations" class="section-premium" role="region" aria-labelledby="titre-realisations">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">04 — Réalisations attendues</span>
+          <h2 id="titre-realisations" class="section-title">Deux versions, une progression</h2>
+          <hr class="section-divider" aria-hidden="true">
+          <p class="section-subtitle">Du front-end pur vers le full-stack avec architecture professionnelle</p>
+        </div>
+
+        <!-- Tableau comparatif -->
+        <div class="reveal mb-5">
+          <div class="table-responsive">
+            <table class="comparison-table" aria-label="Comparaison entre la Version 1 Front-End et la Version 2 Full Stack MVC">
+              <thead>
+                <tr>
+                  <th scope="col">Critère</th>
+                  <th scope="col"><i class="bi bi-layers" aria-hidden="true"></i> Version 1 — Front-End</th>
+                  <th scope="col"><i class="bi bi-hdd-stack" aria-hidden="true"></i> Version 2 — Full Stack MVC</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Technologies</strong></td>
+                  <td>HTML5, CSS3, Bootstrap 5, JavaScript natif</td>
+                  <td>PHP/PDO, MySQL, Architecture MVC + Front identique</td>
+                </tr>
+                <tr>
+                  <td><strong>Stockage des données</strong></td>
+                  <td>localStorage + IndexedDB (côté client)</td>
+                  <td>Base de données MySQL avec PDO sécurisé</td>
+                </tr>
+                <tr>
+                  <td><strong>Architecture</strong></td>
+                  <td>Fichiers plats (1 HTML, 1 CSS, 1 JS)</td>
+                  <td>MVC stricte : config, controllers, models, views, public, routes, tests</td>
+                </tr>
+                <tr>
+                  <td><strong>Authentification</strong></td>
+                  <td>Simulée côté client</td>
+                  <td>Sessions PHP sécurisées</td>
+                </tr>
+                <tr>
+                  <td><strong>Sécurité</strong></td>
+                  <td>Validation JavaScript</td>
+                  <td>Requêtes préparées PDO, validation serveur, sessions</td>
+                </tr>
+                <tr>
+                  <td><strong>Admin</strong></td>
+                  <td>Interface admin JavaScript</td>
+                  <td>Contrôleur API dédié avec routes protégées</td>
+                </tr>
+                <tr>
+                  <td><strong>Panier &amp; commandes</strong></td>
+                  <td>Géré en localStorage</td>
+                  <td>Tables MySQL : cart, orders, order_items</td>
+                </tr>
+                <tr>
+                  <td><strong>Newsletter</strong></td>
+                  <td>Inscription simulée</td>
+                  <td>Table MySQL newsletter avec gestion complète</td>
+                </tr>
+                <tr>
+                  <td><strong>Volume de code</strong></td>
+                  <td>~7 400 lignes (3 fichiers)</td>
+                  <td>~3 400 lignes (10+ fichiers MVC)</td>
+                </tr>
+                <tr>
+                  <td><strong>Environnement</strong></td>
+                  <td>Navigateur web (ouverture directe)</td>
+                  <td>XAMPP (Apache + MySQL, port 90)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Détail Version 1 -->
+        <div class="row g-4 mb-5">
+          <div class="col-lg-6 reveal-left">
+            <div class="card-premium h-100">
+              <h3 class="text-gold mb-3"><i class="bi bi-layers" aria-hidden="true"></i> Version 1 — Front-End</h3>
+              <p>Cette première version est une application 100% client-side. <br> Tout fonctionne dans le navigateur, sans serveur.</p>
+              <h4 class="h5 mt-3 mb-2">Fichiers à produire :</h4>
+              <ul class="list-premium list-check">
+                <li><code>index.html</code> — ~1 385 lignes. <br> Structure complète avec sémantique HTML5 et attributs ARIA</li>
+                <li><code>css/styles.css</code> — ~936 lignes. <br> Design premium avec palette or luxe, polices élégantes</li>
+                <li><code>js/script.js</code> — ~5 126 lignes. <br> Toute la logique métier : produits, panier, fidélité, admin</li>
+              </ul>
+              <h4 class="h5 mt-3 mb-2">Fonctionnalités clés :</h4>
+              <ul class="list-premium list-arrow">
+                <li>Loader de page animé avec branding</li>
+                <li>Navigation responsive avec effets au scroll</li>
+                <li>Catalogue de 12 offres avec filtres par catégorie</li>
+                <li>Fiches produit détaillées en modal</li>
+                <li>Panier complet avec devises (EUR/USD/CHF)</li>
+                <li>Programme fidélité « Club Évasion » avec niveaux</li>
+                <li>Système d'inscription/connexion utilisateur</li>
+                <li>Interface d'administration protégée</li>
+                <li>Liste de souhaits (wishlist)</li>
+                <li>Newsletter avec inscription/désinscription</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal-right">
+            <div class="card-premium h-100">
+              <h3 class="text-gold mb-3"><i class="bi bi-hdd-stack" aria-hidden="true"></i> Version 2 — Full Stack MVC</h3>
+              <p>Cette version transforme l'application en architecture professionnelle PHP avec base de données MySQL.</p>
+              <h4 class="h5 mt-3 mb-2">Structure MVC obligatoire :</h4>
+              <div class="code-block" aria-label="Arborescence du projet MVC">
+                <pre>
+/evasion-prestige-mvc/
+├── config/
+│   └── database.php         (Connexion PDO)
+│   └── evasion_prestige.sql  (Script BDD)
+├── controllers/
+│   └── ApiController.php     (Contrôleur API)
+├── models/
+│   ├── User.php              (Modèle utilisateurs)
+│   ├── Product.php           (Modèle produits)
+│   ├── Cart.php              (Modèle panier)
+│   ├── Order.php             (Modèle commandes)
+│   ├── Wishlist.php          (Modèle favoris)
+│   └── Newsletter.php        (Modèle newsletter)
+├── views/
+│   └── layout.php            (Vue principale)
+├── public/
+│   ├── css/styles.css
+│   ├── js/script.js
+│   └── images/
+├── routes/
+│   └── router.php            (Routeur)
+├── tests/
+│   └── index.php
+├── index.php                  (Point d'entrée)
+└── test.php                   (Tests fonctionnalités)
+   </pre>           
+</div>
+              <h4 class="h5 mt-3 mb-2">Tables MySQL :</h4>
+              <ul class="list-premium list-check">
+                <li><code>products</code> — Les 12 offres de voyage</li>
+                <li><code>users</code> — Membres inscrits avec points fidélité</li>
+                <li><code>cart</code> — Panier par utilisateur</li>
+                <li><code>orders</code> + <code>order_items</code> — Commandes</li>
+                <li><code>wishlist</code> — Liste de souhaits</li>
+                <li><code>newsletter</code> — Abonnés newsletter</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================
+         SECTION 4 : DÉTAIL DES DEUX RÉALISATIONS
+    ======================================================== -->
+
+
+
+
+    <!-- ========================================================
+         SECTION 5 : CONTRAINTES TECHNIQUES
+    ======================================================== -->
+    <section id="contraintes" class="section-premium" role="region" aria-labelledby="titre-contraintes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">05 — Contraintes techniques</span>
+          <h2 id="titre-contraintes" class="section-title">Exigences techniques détaillées</h2>
+          <hr class="section-divider" aria-hidden="true">
+          <p class="section-subtitle">Les standards professionnels à respecter impérativement</p>
+        </div>
+
+        <!-- Accordion -->
+        <div class="accordion accordion-premium" id="accordionContraintes">
+
+          <!-- Front-End -->
+          <div class="accordion-item reveal">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                <i class="bi bi-palette me-2 text-gold" aria-hidden="true"></i> Front-End — HTML, CSS &amp; JavaScript
+              </button>
+            </h3>
+            <div id="collapse1" class="accordion-collapse collapse show">
+              <div class="accordion-body">
+                <ul class="list-premium list-check">
+                  <li><strong>HTML5 sémantique</strong> : utilisation correcte de <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code></li>
+                  <li><strong>Attributs ARIA</strong> obligatoires : <code>role</code>, <code>aria-label</code>, <code>aria-labelledby</code>, <code>aria-expanded</code> sur chaque section et composant interactif</li>
+                  <li><strong>CSS3 moderne</strong> : variables CSS, flexbox, grid, media queries, transitions, animations</li>
+                  <li><strong>Bootstrap 5.3.0</strong> : grille responsive, composants, utilitaires. Personnalisation avec CSS custom</li>
+                  <li><strong>JavaScript natif</strong> exclusivement (aucun framework : pas de React, Vue, Angular, jQuery)</li>
+                  <li><strong>Responsive design</strong> : mobile-first, compatible &lt; 360px, tablettes et desktop</li>
+                  <li><strong>Polices</strong> : Playfair Display (titres), Cormorant Garamond (accents), Montserrat (corps)</li>
+                  <li><strong>Palette or luxe</strong> : #C9A84C / #E8C96B / #8B6914 sur fond sombre #0A0A0B</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Back-End -->
+          <div class="accordion-item reveal" style="transition-delay: 0.1s;">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                <i class="bi bi-server me-2 text-gold" aria-hidden="true"></i> Back-End — PHP &amp; Architecture MVC
+              </button>
+            </h3>
+            <div id="collapse2" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="list-premium list-check">
+                  <li><strong>PHP natif</strong> avec PDO exclusivement (pas de framework Laravel, Symfony…)</li>
+                  <li><strong>Architecture MVC stricte</strong> : séparation claire Modèle / Vue / Contrôleur</li>
+                  <li><strong>Routeur PHP</strong> : toutes les requêtes passent par <code>index.php</code> → <code>router.php</code></li>
+                  <li><strong>Contrôleur API</strong> : gestion de toutes les requêtes AJAX dans <code>ApiController.php</code></li>
+                  <li><strong>Modèles</strong> : une classe par entité (User, Product, Cart, Order, Wishlist, Newsletter)</li>
+                  <li><strong>Sessions PHP</strong> pour l'authentification (interdiction du localStorage pour les données persistantes)</li>
+                  <li><strong>Compatibilité XAMPP</strong> sur port 90, chemins dynamiques (fonctionne quel que soit le nom du dossier)</li>
+                  <li><strong>Fichier test.php</strong> obligatoire : test de connexion PDO, routing MVC et fonctionnalités principales</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Base de données -->
+          <div class="accordion-item reveal" style="transition-delay: 0.2s;">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                <i class="bi bi-database me-2 text-gold" aria-hidden="true"></i> Base de données MySQL
+              </button>
+            </h3>
+            <div id="collapse3" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="list-premium list-check">
+                  <li>Base de données <code>evasion_prestige</code> en <strong>utf8mb4 / utf8mb4_unicode_ci</strong></li>
+                  <li><strong>7 tables minimum</strong> : products, users, cart, orders, order_items, wishlist, newsletter</li>
+                  <li><strong>Moteur InnoDB</strong> pour les contraintes d'intégrité</li>
+                  <li><strong>Requêtes préparées PDO</strong> systématiques (anti-injection SQL)</li>
+                  <li>Script SQL complet fourni dans <code>config/evasion_prestige.sql</code></li>
+                  <li>Insertion des 12 offres de voyage avec toutes leurs caractéristiques</li>
+                  <li>Compte admin pré-créé : <code>admin@evasion-prestige.fr/EvasionAdmin2025!</code></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sécurité -->
+          <div class="accordion-item reveal" style="transition-delay: 0.3s;">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                <i class="bi bi-shield-lock me-2 text-gold" aria-hidden="true"></i> Sécurité
+              </button>
+            </h3>
+            <div id="collapse4" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="list-premium list-check">
+                  <li><strong>Validation côté serveur</strong> de toutes les entrées utilisateur</li>
+                  <li><strong>Requêtes préparées PDO</strong> avec paramètres liés (bindParam / bindValue)</li>
+                  <li><strong>Mots de passe hashés</strong> avec <code>password_hash()</code> et vérifiés avec <code>password_verify()</code></li>
+                  <li><strong>Protection CSRF</strong> sur les formulaires critiques</li>
+                  <li><strong>Échappement des sorties</strong> avec <code>htmlspecialchars()</code></li>
+                  <li><strong>Sessions sécurisées</strong> : régénération d'identifiant, expiration configurée</li>
+                  <li><strong>Pas d'affichage d'erreurs PHP</strong> en production (<code>display_errors = 0</code>)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Performance & Accessibilité -->
+          <div class="accordion-item reveal" style="transition-delay: 0.4s;">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                <i class="bi bi-speedometer2 me-2 text-gold" aria-hidden="true"></i> Performance &amp; Accessibilité
+              </button>
+            </h3>
+            <div id="collapse5" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="list-premium list-check">
+                  <li><strong>Lighthouse 100%</strong> sur les 4 critères : Performance, Accessibilité, Bonnes pratiques, SEO</li>
+                  <li><strong>Zéro erreur</strong> dans la console du navigateur</li>
+                  <li><strong>WCAG strict</strong> : contrastes AA ou AAA, taille de texte minimum 1.1rem</li>
+                  <li><strong>Navigation clavier complète</strong> : tous les éléments interactifs atteignables au Tab</li>
+                  <li><strong>Images optimisées</strong> : formats modernes (WebP), dimensions appropriées, attributs alt</li>
+                  <li><strong>Chargement optimisé</strong> : CSS critique inline si nécessaire, JavaScript defer/async</li>
+                  <li><strong>Animations fluides</strong> : utilisation de <code>transform</code> et <code>opacity</code> (accélération GPU)</li>
+                  <li><strong>A quoi ça sert un CPU ?</strong> <br>
+                Le CPU (Central Processing Unit), autrement dit unité centrale de traitement, est pour l’ordinateur ce que l’on peut le plus rapprocher d’un cerveau pour l’homme. Aussi appelé processeur, le CPU est donc l’une des pièces les plus importantes d’un ordinateur. En effet, il va permettre d’effectuer les échanges entre tous les composants d’un PC. Ainsi, un processeur va chercher les informations stockées dans la mémoire vive ou le disque dur afin de les traiter et ensuite d’afficher le résultat à l’écran. Vous l’avez compris, sans le CPU l’ordinateur ne peut pas “réfléchir” et ainsi fonctionner. Face à la demande de plus en plus de rapidité, les CPU ont énormément évolué depuis leur création pour aujourd’hui arrivé à des processeurs capables de réaliser de nombreuses tâches en même temps et ce en affichant des résultats pratiquement instantanés.
+                </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+     <!-- ========================================================
+         SECTION 5 : CONTRAINTES TECHNIQUES
+    ======================================================== -->
+
+
+
+
+    <!-- ========================================================
+         SECTION 6 : ATTENDUS PROFESSIONNELS
+    ======================================================== -->
+    <section id="attendus" class="section-premium" role="region" aria-labelledby="titre-attendus">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">06 — Attendus professionnels</span>
+          <h2 id="titre-attendus" class="section-title">Ce qu'un jury professionnel attend</h2>
+          <hr class="section-divider" aria-hidden="true">
+          <p class="section-subtitle">Les critères de qualité qui font la différence lors de l'examen</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="card-premium text-center h-100">
+              <div class="card-icon mx-auto"><i class="bi bi-code-slash" aria-hidden="true"></i></div>
+              <h3 class="card-title">Qualité du code</h3>
+              <p class="card-text">Code propre, structuré, indenté et commenté. <br> Variables explicites <br> (en anglais de préférence). Sections clairement séparées avec des blocs explicatifs.</p>
+              <div class="progress-premium mt-3" role="progressbar" aria-label="Importance : 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar-gold" data-width="95%"></div>
+              </div>
+              <small class="text-gold mt-1 d-block">Importance : 95%</small>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal" style="transition-delay: 0.1s;">
+            <div class="card-premium text-center h-100">
+              <div class="card-icon mx-auto"><i class="bi bi-diagram-3" aria-hidden="true"></i></div>
+              <h3 class="card-title">Architecture MVC</h3>
+              <p class="card-text">Séparation stricte des responsabilités. <br> Chaque fichier a un rôle clair. <br> Le routeur gère les URLs, les contrôleurs la logique, les modèles les données.</p>
+              <div class="progress-premium mt-3" role="progressbar" aria-label="Importance : 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar-gold" data-width="90%"></div>
+              </div>
+              <small class="text-gold mt-1 d-block">Importance : 90%</small>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal" style="transition-delay: 0.2s;">
+            <div class="card-premium text-center h-100">
+              <div class="card-icon mx-auto"><i class="bi bi-phone" aria-hidden="true"></i></div>
+              <h3 class="card-title">Expérience utilisateur</h3>
+              <p class="card-text">Interface fluide, responsive et intuitive. <br> Animations légères, feedback utilisateur clair, design cohérent et professionnel sur tous les écrans.</p>
+              <div class="progress-premium mt-3" role="progressbar" aria-label="Importance : 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar-gold" data-width="85%"></div>
+              </div>
+              <small class="text-gold mt-1 d-block">Importance : 85%</small>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal" style="transition-delay: 0.3s;">
+            <div class="card-premium text-center h-100">
+              <div class="card-icon mx-auto"><i class="bi bi-cloud-upload" aria-hidden="true"></i></div>
+              <h3 class="card-title">Déploiement</h3>
+              <p class="card-text">Le projet doit être fonctionnel immédiatement. <br> Version 1 : ouverture directe dans le navigateur. <br>Version 2 : installation XAMPP avec instructions claires.</p>
+              <div class="progress-premium mt-3" role="progressbar" aria-label="Importance : 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar-gold" data-width="80%"></div>
+              </div>
+              <small class="text-gold mt-1 d-block">Importance : 80%</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Callout pédagogique -->
+        <div class="callout-premium warning mt-5 reveal">
+          <div class="callout-title"><i class="bi bi-lightbulb" aria-hidden="true"></i> Exigence pédagogique cruciale</div>
+          <p class="callout-text">Le code doit être <strong>adapté à des débutants complets</strong>. <br> Cela signifie : un commentaire au-dessus de chaque ligne importante, des explications claires de chaque fichier, des variables simples et explicites et des sections explicatives avec des blocs <code>/* EXPLICATION DU FICHIER */</code>. <br> La lisibilité est aussi importante que la fonctionnalité.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================
+         SECTION 6 : ATTENDUS PROFESSIONNELS
+    ======================================================== -->
+
+
+
+
+    <!-- ========================================================
+         SECTION 7 : CRITÈRES D'ÉVALUATION
+    ======================================================== -->
+    <section id="evaluation" class="section-premium" role="region" aria-labelledby="titre-evaluation">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">07 — Critères d'évaluation</span>
+          <h2 id="titre-evaluation" class="section-title">Grille d'évaluation détaillée</h2>
+          <hr class="section-divider" aria-hidden="true">
+          <p class="section-subtitle">Comment votre travail sera noté lors du passage du titre professionnel</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Techniques -->
+          <div class="col-lg-6 reveal-left">
+            <div class="card-premium h-100">
+              <h3 class="text-gold mb-3"><i class="bi bi-gear" aria-hidden="true"></i> Critères techniques</h3>
+              <ul class="list-premium list-check">
+                <li>HTML5 sémantique correct (validation W3C sans erreurs)</li>
+                <li>CSS organisé avec variables et méthodologie cohérente</li>
+                <li>JavaScript fonctionnel sans erreurs en console</li>
+                <li>Architecture MVC respectée (V2) avec séparation stricte</li>
+                <li>Requêtes PDO préparées systématiquement</li>
+                <li>Base de données correctement normalisée</li>
+                <li>Routeur fonctionnel avec gestion des routes</li>
+                <li>Fichier test.php complet et opérationnel</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Fonctionnels -->
+          <div class="col-lg-6 reveal-right">
+            <div class="card-premium h-100">
+              <h3 class="text-gold mb-3"><i class="bi bi-check2-all" aria-hidden="true"></i> Critères fonctionnels</h3>
+              <ul class="list-premium list-check">
+                <li>Toutes les 12 offres affichées avec filtres fonctionnels</li>
+                <li>Panier complet (ajout, suppression, quantité, devises)</li>
+                <li>Système d'inscription et de connexion opérationnel</li>
+                <li>Programme fidélité « Club Évasion » fonctionnel</li>
+                <li>Interface administration protégée et complète</li>
+                <li>Newsletter avec inscription/désinscription</li>
+                <li>Wishlist (liste de souhaits) opérationnelle</li>
+                <li>Design strictement identique entre V1 et V2</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- UX/UI -->
+          <div class="col-lg-6 reveal-left" style="transition-delay: 0.15s;">
+            <div class="card-premium h-100">
+              <h3 class="text-gold mb-3"><i class="bi bi-brush" aria-hidden="true"></i> Critères UX/UI</h3>
+              <ul class="list-premium list-check">
+                <li>Design premium cohérent (palette or luxe respectée)</li>
+                <li>Responsive parfait sur mobile, tablette et desktop</li>
+                <li>Animations fluides et non-intrusives</li>
+                <li>Loader de page avec branding</li>
+                <li>Micro-interactions (hover, focus, transitions)</li>
+                <li>Typographie hiérarchisée et lisible</li>
+                <li>Scrollbar personnalisée</li>
+                <li>Bouton retour en haut avec effets</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Accessibilité -->
+          <div class="col-lg-6 reveal-right" style="transition-delay: 0.15s;">
+            <div class="card-premium h-100">
+              <h3 class="text-gold mb-3"><i class="bi bi-universal-access" aria-hidden="true"></i> Critères d'accessibilité</h3>
+              <ul class="list-premium list-check">
+                <li>Score Lighthouse Accessibilité : 100%</li>
+                <li>Contrastes WCAG AA ou AAA respectés</li>
+                <li>Attributs ARIA correctement implémentés</li>
+                <li>Navigation clavier complète et intuitive</li>
+                <li>Taille de texte minimum 1.1rem partout</li>
+                <li>Attributs <code>alt</code> sur toutes les images</li>
+                <li>Labels sur tous les champs de formulaire</li>
+                <li>Rôles ARIA sur les sections et composants</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================
+         SECTION 7 : CRITÈRES D'ÉVALUATION
+    ======================================================== -->
+
+
+
+
+    <!-- ========================================================
+         SECTION 8 : CONSEILS MÉTHODOLOGIQUES
+    ======================================================== -->
+    <section id="conseils" class="section-premium" role="region" aria-labelledby="titre-conseils">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">08 — Conseils méthodologiques</span>
+          <h2 id="titre-conseils" class="section-title">Les clés de votre réussite</h2>
+          <hr class="section-divider" aria-hidden="true">
+          <p class="section-subtitle">Méthodologie et bonnes pratiques pour mener votre projet à terme</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 reveal">
+            <div class="card-premium h-100">
+              <div class="card-icon"><i class="bi bi-kanban" aria-hidden="true"></i></div>
+              <h3 class="card-title">Organisation du travail</h3>
+              <ul class="list-premium list-arrow">
+                <li>Découpez le projet en tâches petites et réalisables</li>
+                <li>Fixez-vous des objectifs hebdomadaires</li>
+                <li>Commencez par la structure HTML avant le design</li>
+                <li>Testez régulièrement dans le navigateur</li>
+                <li>Utilisez les outils de développement (F12)</li>
+                <li>Sauvegardez votre travail quotidiennement <br> (Git recommandé)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal" style="transition-delay: 0.1s;">
+            <div class="card-premium h-100">
+              <div class="card-icon"><i class="bi bi-journal-code" aria-hidden="true"></i></div>
+              <h3 class="card-title">Bonnes pratiques</h3>
+              <ul class="list-premium list-arrow">
+                <li>Écrivez d'abord, optimisez ensuite</li>
+                <li>Commentez votre code au fur et à mesure</li>
+                <li>Validez votre HTML avec le validateur W3C</li>
+                <li>Testez sur Lighthouse après chaque section</li>
+                <li>Ne copiez pas de code que vous ne comprenez pas</li>
+                <li>Respectez l'indentation <br> (2 ou 4 espaces, soyez cohérent)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal" style="transition-delay: 0.2s;">
+            <div class="card-premium h-100">
+              <div class="card-icon"><i class="bi bi-person-check" aria-hidden="true"></i></div>
+              <h3 class="card-title">Autonomie &amp; ressources</h3>
+              <ul class="list-premium list-arrow">
+                <li>Ce projet se fait en autonomie complète</li>
+                <li>Vos ressources : <br> cours MODE 83 + supports gratuits en ligne</li>
+                <li><a href="https://developer.mozilla.org/fr/docs/Web" target="_blank" rel="noopener noreferrer" title="Cliquez ici pour en savoir plus">MDN Web Docs (Mozilla)</a> <br> — la référence absolue</li>
+                <li><a href="https://www.w3schools.com/where_to_start.asp" target="_blank" rel="noopener noreferrer" title="Cliquez ici pour en savoir plus">W3Schools</a> <br> pour les exemples rapides</li>
+                <li><a href="https://php.net/manual/fr/index.php" target="_blank" rel="noopener noreferrer" title="Cliquez ici pour en savoir plus">PHP.net</a> <br> pour la documentation officielle PHP</li>
+                <li>Quand vous bloquez : relisez, cherchez, expérimentez, puis demandez en dernier recours</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Callout important -->
+        <div class="callout-premium danger mt-5 reveal">
+          <div class="callout-title"><i class="bi bi-exclamation-triangle" aria-hidden="true"></i> Rappel fondamental</div>
+          <p class="callout-text">Vous partez de <strong>zéro</strong>. <br> Les deux versions détaillées comme référence dans ce cahier des charges sont les <strong>résultats attendus</strong> que vous n'aurez pas — elles servent uniquement de barème pour l'évaluation. Votre mission est de construire ces applications par vous-même, ligne par ligne, en mobilisant vos connaissances. <br> C'est la meilleure façon d'apprendre et de prouver votre maîtrise lors du passage du titre. <br> Ne cherchez pas à faire du « copier-coller » de code que vous ne comprenez pas, même si cela peut sembler plus rapide. <br> Chaque ligne doit être écrite par vous, comprise par vous, et commentée pour expliquer son rôle. <br> C'est ainsi que vous développerez les compétences solides et durables qui feront de vous un véritable développeur web professionnel.
+            Un cahier des charges pour chacune de ces deux versions est fourni en plus dans ce document, avec des détails techniques et fonctionnels précis. Utilisez-les comme guide pour structurer votre travail, mais n'oubliez pas que votre code doit être le fruit de votre propre réflexion et de votre propre effort. <br> La réussite de ce projet repose sur votre capacité à apprendre, à expérimenter et à résoudre les problèmes par vous-même. C'est un défi, mais c'est aussi une opportunité incroyable de grandir en tant que développeur web. <br>
+            Voici les liens vers les cahiers des charges détaillés pour les deux versions, à utiliser comme référence tout au long de votre travail :
+            <ul class="list-premium list-link mt-3">
+              <li><a href="https://pythonman83.github.io/CDC-evasion-prestige-front/" target="_blank" rel="noopener noreferrer" title="Cahier des charges détaillé pour la version front-end">Cahier des charges détaillé pour la version front-end</a></li>
+              <li><a href="https://pythonman83.github.io/CDC-evation-prestige-mvc/" target="_blank" rel="noopener noreferrer" title="Cahier des charges détaillé pour la version full stack MVC">Cahier des charges détaillé pour la version full stack MVC</a></li>
+            </ul>
+          </p>
+        </div>
+
+        <!-- Étapes suggérées -->
+        <div class="row g-4 mt-4">
+          <div class="col-12 reveal">
+            <div class="card-premium">
+              <h3 class="text-gold mb-3"><i class="bi bi-list-ol" aria-hidden="true"></i> Ordre de réalisation suggéré</h3>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <h4 class="h5 text-gold">Version 1 — Front-End</h4>
+                  <ul class="list-premium list-check">
+                    <li><strong>Étape 1</strong> — Structure HTML complète avec sémantique</li>
+                    <li><strong>Étape 2</strong> — Intégration Bootstrap + CSS personnalisé</li>
+                    <li><strong>Étape 3</strong> — Responsive design (mobile-first)</li>
+                    <li><strong>Étape 4</strong> — JavaScript : données produits + affichage</li>
+                    <li><strong>Étape 5</strong> — Filtres, tri, recherche</li>
+                    <li><strong>Étape 6</strong> — Panier + devises + localStorage</li>
+                    <li><strong>Étape 7</strong> — Système utilisateur + fidélité</li>
+                    <li><strong>Étape 8</strong> — Administration + newsletter</li>
+                    <li><strong>Étape 9</strong> — Animations, loader, finitions</li>
+                    <li><strong>Étape 10</strong> — Tests Lighthouse + corrections</li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <h4 class="h5 text-gold">Version 2 — Full Stack MVC</h4>
+                  <ul class="list-premium list-check">
+                    <li><strong>Étape 1</strong> — Créer l'arborescence MVC</li>
+                    <li><strong>Étape 2</strong> — Configurer database.php (connexion PDO)</li>
+                    <li><strong>Étape 3</strong> — Créer le script SQL + importer les données</li>
+                    <li><strong>Étape 4</strong> — Implémenter index.php + router.php</li>
+                    <li><strong>Étape 5</strong> — Créer les modèles (Product, User…)</li>
+                    <li><strong>Étape 6</strong> — Créer ApiController.php</li>
+                    <li><strong>Étape 7</strong> — Adapter le JavaScript (AJAX → PHP)</li>
+                    <li><strong>Étape 8</strong> — Tester chaque fonctionnalité</li>
+                    <li><strong>Étape 9</strong> — Créer test.php complet</li>
+                    <li><strong>Étape 10</strong> — Vérifier identité visuelle V1 = V2</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================
+         SECTION 8 : CONSEILS MÉTHODOLOGIQUES
+    ======================================================== -->
+
+
+
+    <!-- ========================================================
+         SECTION 9 : CONCLUSION INSPIRANTE
+    ======================================================== -->
+    <section id="conclusion" class="section-premium" role="region" aria-labelledby="titre-conclusion">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">09 — Conclusion</span>
+          <h2 id="titre-conclusion" class="section-title">Votre avenir commence ici</h2>
+          <hr class="section-divider" aria-hidden="true">
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center reveal">
+            <p class="lead" style="font-family: var(--font-elegant); font-size: 1.6rem; font-style: italic; color: var(--gris-clair);">
+              « Le chemin qui mène à l'expertise est pavé de lignes de code, de bugs résolus et de petites victoires quotidiennes. »
+            </p>
+
+            <div class="section-ornament my-4" aria-hidden="true"><i class="bi bi-diamond-fill"></i></div>
+
+            <p>En réalisant « Évasion Prestige » de A à Z, vous ne créez pas seulement un site web <br> — vous construisez les <strong class="text-gold">fondations de votre carrière</strong>. <br> Chaque ligne de code, chaque bug corrigé, chaque problème résolu renforce vos compétences et votre confiance.</p>
+
+            <p>À la fin de ce parcours, vous serez capable de concevoir, développer et déployer une application web professionnelle complète. <br> Vous maîtriserez le front-end, le back-end, les bases de données, l'accessibilité et l'architecture logicielle. Ce sont <strong>les compétences les plus demandées</strong> sur le marché du travail numérique.</p>
+
+            <p>Le titre professionnel DWWM de niveau 5 n'est pas une fin — c'est un <strong class="text-gold">début</strong>. <br> Le début d'une carrière riche, créative et en constante évolution. <br> Le monde du web a besoin de développeurs passionnés, rigoureux et autonomes.</p>
+
+            <p class="mt-4"><strong class="text-gold" style="font-size: 1.2rem;">Ce développeur, c'est vous.</strong></p>
+
+            <div class="section-ornament my-4" aria-hidden="true"><i class="bi bi-diamond-fill"></i></div>
+
+            <div class="mt-4">
+              <a href="#hero" class="btn-outline-gold" aria-label="Revenir au début du cahier des charges">
+                <i class="bi bi-arrow-up-circle" aria-hidden="true"></i>
+                Revenir au début
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================
+         SECTION 9 : CONCLUSION INSPIRANTE
+    ======================================================== -->
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer-premium" role="contentinfo" aria-label="Pied de page">
+    <div class="container">
+      <div class="footer-brand">MODE <span>83</span></div>
+      <p class="footer-text">Centre de formation au numérique · Draguignan, Var</p>
+      <p class="footer-text">Formation DWWM — Titre Professionnel Niveau 5</p>
+      <hr class="footer-divider" aria-hidden="true">
+      <p class="footer-text" style="font-size: 0.85rem; color: #8E8E99;">
+        Cahier des charges · Projet fil rouge « Évasion Prestige »<br>
+        Conçu avec <i class="bi bi-heart-fill text-gold" aria-hidden="true"></i> par Jean-Claude Lugo — MODE 83
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       BOUTON RETOUR EN HAUT
+       ============================================================ -->
+  <button id="btn-top" aria-label="Retour en haut de page" title="Retour en haut">
+    <i class="bi bi-chevron-up" aria-hidden="true"></i>
+    <span class="pulse-ring" aria-hidden="true"></span>
+  </button>
+
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <!-- Bootstrap 5.3.0 JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js" defer></script>
+
+  
+  <!-- Script personnalisé -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
